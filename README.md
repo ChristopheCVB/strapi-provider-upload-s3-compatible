@@ -81,10 +81,7 @@ When `isPrivate` is set to `false`, files are accessible via direct URLs without
 
 ### Requirements
 
-- Node.js >= 20
-- pnpm 10.23.0
-or
-- Volta.sh
+Install [mise](https://mise.jdx.dev/), then run `mise trust` and `mise install` from the repository root. mise reads the Node.js and pnpm versions from `package.json`.
 
 ## License
 
